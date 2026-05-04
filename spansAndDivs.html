@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Apans and Divs</title>
+    </head>
+    <body>
+        <h1>What are &lt;span&gt;s and &lt;div&gt;s?</h1>
+        <h2>&lt;span&gt; - Inline container</h2>
+        <ul>
+            <li>The span tag is an <strong>inline container</strong></li>
+            <li>groups a part of text or other inline elements without breaking document flow</li>
+            <li>Mostly used to apply styles like colors and fonts inside textelements</li>
+        </ul>
+        <h3>Examle</h3>
+        <p>
+            This paragraph contains a span to 
+            <span style="color:darkgoldenrod; font-size: 3em">color this text</span>,
+            but not this text. Notice the change was inline and did not start on
+            a new line or add one after.
+        </p>
+        <h2>&lt;div&gt; - Block container</h2>
+        <ul>
+            <li>The div tag is a <strong>block-level container</strong></li>
+            <li>It is used to group larger sections of html content</li>
+            <li>
+                It creates a block that takes up the full width of its parent
+                container, pushing content berfore and after to new lines.
+            </li>
+            <li>Often used to divide a page into sections or containers</li>
+        </ul>
+        <h3>Example</h3>
+        <p>
+            <em><strong>Note: </strong></em>To demo block level begavior, we are 
+            using a bad practice of putting a div inside a paragraph
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit quam praesentium 
+            facilis quaerat maiores. Quibusdam <div style="color:cornsilk;background-color: rgb(14, 180, 202); font-size: 1em;">Hello, I'm a div!</div> 
+            officiis necessitatibus placeat nemo possimus?
+        </p>
+    </body>
+</html>
